@@ -1,0 +1,19 @@
+<section>
+  <h1 class="title">Cursos Disponíveis</h1>
+  <div class="grid">
+    <% cursos.forEach(course => { %>
+      <article class="card">
+        <header>
+          <h2><%= course.titulo %></h2>
+          <p class="muted"><%= course.nivel %></p>
+        </header>
+        <ul class="meta">
+          <li>Início: <strong><%= new Date(course.inicio).toLocaleDateString('pt-BR') %></strong></li>
+          <li>Duração: <strong><%= course.duracao %></strong></li>
+          <li>Preço: <strong><%= formatBRL(course.preco) %></strong></li>
+        </ul>
+        <a class="btn btn-primary" href="/curso/<%= course.id %>">Ver detalhes</a>
+      </article>
+    <% }) %>
+  </div>
+</section>

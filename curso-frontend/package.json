@@ -1,0 +1,23 @@
+{
+  "name": "curso-store",
+  "version": "1.0.0",
+  "description": "Site de vendas de cursos online com Node.js, Express, EJS e autenticação simples.",
+  "main": "aplicacao.js",
+  "scripts": {
+    "start": "node aplicacao.js",
+    "dev": "nodemon aplicacao.js"
+  },
+  "keywords": [],
+  "author": "Kaio Martins Pereira",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "ejs": "^3.1.10",
+    "express": "^4.19.2",
+    "express-ejs-layouts": "^2.5.1",
+    "express-session": "^1.17.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

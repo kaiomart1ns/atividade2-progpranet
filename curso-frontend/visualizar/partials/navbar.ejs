@@ -1,0 +1,11 @@
+<nav class="navbar">
+  <a class="brand" href="/">CursoStore</a>
+  <div class="spacer"></div>
+  <% if (logado) { %>
+    <form action="/sair" method="post">
+      <button class="btn">Sair</button>
+    </form>
+  <% } else { %>
+    <a class="btn" href="/login">Entrar</a>
+  <% } %>
+</nav>

@@ -1,0 +1,23 @@
+<section class="course">
+  <h1 class="title"><%= curso.titulo %></h1>
+  <div class="course-grid">
+    <div>
+      <p class="muted">Nível: <strong><%= curso.nivel %></strong></p>
+      <p>Instrutor: <strong><%= curso.instrutor %></strong></p>
+      <p>Início: <strong><%= new Date(curso.inicio).toLocaleDateString('pt-BR') %></strong></p>
+      <p>Duração: <strong><%= curso.duracao %></strong></p>
+      <p>Vagas disponíveis: <strong><%= curso.vagas %></strong></p>
+      <p class="desc"><%= curso.descricao %></p>
+    </div>
+    <aside class="box">
+      <div class="price">Preço: <strong id="unitPrice" data-price="<%= curso.preco %>"><%= formatBRL(curso.preco) %></strong></div>
+      <label>Quantidade de vagas
+        <input id="qty" type="number" min="1" max="<%= curso.vagas %>" value="1" />
+      </label>
+      <div class="total">Total: <strong id="total"></strong></div>
+      <button class="btn btn-primary" id="buyBtn">Comprar</button>
+      <p class="muted sm">* Demonstração: não processa pagamento real.</p>
+    </aside>
+  </div>
+</section>
+<script src="/publico/js/detalhes.js"></script>

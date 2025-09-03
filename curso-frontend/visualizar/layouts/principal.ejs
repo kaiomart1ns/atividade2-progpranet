@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= titulo %> – CursoStore</title>
+  <link rel="stylesheet" href="/publico/css/estilos.css" />
+</head>
+<body>
+  <%- include("../partials/navbar", { logado: typeof logado !== 'undefined' ? logado : false }) %>
+  <main class="container">
+    <%- body %>
+  </main>
+  <footer class="footer">&copy; <%= new Date().getFullYear() %> CursoStore</footer>
+</body>
+</html>

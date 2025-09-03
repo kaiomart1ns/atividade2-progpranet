@@ -1,0 +1,16 @@
+<section class="auth">
+  <h1 class="title">Entrar</h1>
+  <% if (erro) { %>
+    <div class="alert"><%= erro %></div>
+  <% } %>
+  <form method="post" action="/login" class="form">
+    <input type="hidden" name="next" value="<%= next %>">
+    <label>Usuário
+      <input name="login" required placeholder="aluno" />
+    </label>
+    <label>Senha
+      <input type="password" name="senha" required placeholder="123456" />
+    </label>
+    <button class="btn btn-primary" type="submit">Entrar</button>
+  </form>
+</section>
